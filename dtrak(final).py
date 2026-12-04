@@ -67,10 +67,10 @@ def get_track_info(track_name, artist_name):
         result_text.insert("end", "No results found.\n")
 
 get_track_info_button = ctk.CTkButton(root, text="Get Track Info", command=lambda: get_track_info(track_entry.get(), artist_entry.get()))
-get_track_info_button.pack(pady=10)
+get_track_info_button.pack(pady=10, padx=20)
 
 result_text = ctk.CTkTextbox(root, width=700, height=500)
-result_text.pack(pady=10)  
+result_text.pack(pady=10, padx=20, fill="both", expand=True)  
 
 def format_and_print(data):
         title = data['title']
