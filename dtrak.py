@@ -77,6 +77,8 @@ def format_and_print(data):
         album_data = response.json()
         label = album_data.get('label', 'N/A')
         genres = album_data.get('genres', {}).get('data', [])
+        preview_url = data.get('preview', 'N/A')
+        result_text.insert("end", f"Preview URL: {preview_url}\n")
         result_text.insert("end", f"Record label: {label}\n")
         for genre in genres:
             result_text.insert("end", f"Genre: {genre['name']}\n")
